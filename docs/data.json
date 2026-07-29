@@ -1,0 +1,37 @@
+{
+  "_comment": "Sample data. Replace with your own pipeline output; the schema is documented in README.md.",
+  "generated_at": "2026-07-28T08:00:00Z",
+  "period": { "label": "21–27 Jul 2026", "days": 7 },
+  "kpis": [
+    { "id": "visitors",  "label": "Visitors",        "value": 18420, "previous": 16890, "format": "number",  "goal": 20000, "direction": "up" },
+    { "id": "signups",   "label": "Signups",         "value": 412,   "previous": 447,   "format": "number",  "goal": 500,   "direction": "up" },
+    { "id": "activated", "label": "Activated",       "value": 168,   "previous": 141,   "format": "number",  "goal": 200,   "direction": "up" },
+    { "id": "cac",       "label": "Blended CAC",     "value": 84,    "previous": 97,    "format": "currency","goal": 75,    "direction": "down" },
+    { "id": "mrr",       "label": "New MRR",         "value": 12840, "previous": 11200, "format": "currency","goal": 15000, "direction": "up" },
+    { "id": "reply",     "label": "Outbound reply",  "value": 8.4,   "previous": 11.2,  "format": "percent", "goal": 12,    "direction": "up" }
+  ],
+  "funnel": [
+    { "stage": "Visitors",      "count": 18420 },
+    { "stage": "Signups",       "count": 412 },
+    { "stage": "Activated",     "count": 168 },
+    { "stage": "Opportunities", "count": 47 },
+    { "stage": "Closed won",    "count": 11 }
+  ],
+  "channels": [
+    { "name": "Organic search", "sessions": 7310, "signups": 168, "cac": 0,   "trend": [92,88,101,110,115,121,128] },
+    { "name": "Paid search",    "sessions": 4120, "signups": 104, "cac": 118, "trend": [74,80,79,71,68,64,61] },
+    { "name": "LinkedIn",       "sessions": 2880, "signups": 71,  "cac": 96,  "trend": [40,44,49,52,58,63,69] },
+    { "name": "Referral",       "sessions": 2210, "signups": 44,  "cac": 12,  "trend": [30,31,29,33,35,34,38] },
+    { "name": "Direct",         "sessions": 1900, "signups": 25,  "cac": 0,   "trend": [26,24,25,27,26,28,27] }
+  ],
+  "series": {
+    "labels": ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    "signups":  [68, 74, 81, 66, 59, 32, 32],
+    "activated":[24, 29, 33, 27, 25, 16, 14]
+  },
+  "alerts": [
+    { "level": "warn",  "text": "Outbound reply rate down 2.8 points week over week. Sequence B launched Tuesday — check step 2 copy before scaling spend." },
+    { "level": "info",  "text": "Organic search overtook paid search on signups for the first time. Six-week trend, not a spike." },
+    { "level": "error", "text": "Analytics goal 'demo_request' returned no data Thursday. Treat Thursday as unknown, not as zero." }
+  ]
+}
